@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Atelier</string>
+    <string name="announcement_free_shipping">COMPLIMENTARY EXPRESS SHIPPING ON ORDERS OVER $150  •  USE CODE ATELIER15 FOR 15% OFF</string>
+    <string name="hero_badge">WINTER 2026 COLLECTION</string>
+    <string name="hero_headline">Curated Craft for Modern Living</string>
+    <string name="hero_subheadline">Architectural audio, Italian leather goods, and sculptural objects designed to endure.</string>
+    <string name="cta_shop_now">Shop Now</string>
+    <string name="cta_explore_collections">Explore Collections</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_account">Account</string>
+    <string name="search_placeholder">Search products, SKUs, brands…</string>
+    <string name="empty_cart_title">Your Atelier bag is empty</string>
+    <string name="empty_cart_subtitle">Explore curated objects, audio gear, and tailored essentials.</string>
+    <string name="empty_wishlist_title">No saved favorites yet</string>
+    <string name="empty_wishlist_subtitle">Tap the heart on any item to save it and track price drops or restocks.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

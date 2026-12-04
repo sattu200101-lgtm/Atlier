@@ -1,0 +1,6 @@
+{
+  "name": "Atelier",
+  "description": "Premium full-featured e-commerce shopping, cart, checkout, order tracking, and store management app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

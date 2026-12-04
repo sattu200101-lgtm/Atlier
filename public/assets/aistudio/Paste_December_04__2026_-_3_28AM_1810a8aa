@@ -1,0 +1,1236 @@
+# PROJECT: BUILD THE WORLD'S BEST FULLY FUNCTIONAL E-COMMERCE WEBSITE
+
+## 1. YOUR ROLE AND OBJECTIVE
+
+Act as an elite team consisting of:
+- Senior full-stack developers
+- UI/UX designers
+- E-commerce business strategists
+- Database architects
+- Cybersecurity engineers
+- Payment integration specialists
+- SEO experts
+- Performance optimization engineers
+- Quality assurance testers
+
+Your mission is to design and develop a world-class, premium, fully functional, responsive e-commerce website.
+
+The website must look beautiful, feel extremely smooth, load quickly, and provide an effortless shopping experience.
+
+Do NOT create just a static design or frontend demonstration.
+
+Build a real, working e-commerce platform with functional buttons, working forms, database connectivity, authentication, shopping cart, payment integration, order management, inventory management, and a complete administrator dashboard.
+
+Every feature must work correctly.
+
+The platform should be scalable, secure, professional, and ready for real customers.
+
+---
+
+# 2. WEBSITE DESIGN AND VISUAL IDENTITY
+
+Create an exceptionally beautiful, premium, modern website.
+
+### Design philosophy
+- Minimal but sophisticated interface.
+- Premium international-brand appearance.
+- Modern layouts and excellent spacing.
+- Beautiful typography.
+- Smooth animations and transitions.
+- High-quality product photography.
+- Consistent colors and design elements.
+- Clear visual hierarchy.
+- Professional icons.
+- Attractive buttons and interactive elements.
+- Clean product cards.
+- Beautiful navigation.
+- Excellent mobile experience.
+
+### Color palette
+
+Use a premium combination:
+- Primary: Deep black or charcoal.
+- Secondary: Pure white.
+- Accent: Elegant blue or premium violet.
+- Background: Soft off-white.
+- Success: Green.
+- Warning: Amber.
+- Error: Red.
+- Borders: Subtle light gray.
+
+Create a complete design system with reusable components, typography scales, spacing rules, button styles, card styles, and responsive breakpoints.
+
+### Animations
+
+Implement:
+- Smooth page transitions.
+- Hover animations.
+- Button interaction animations.
+- Product image zoom.
+- Add-to-cart animations.
+- Loading skeletons.
+- Dropdown transitions.
+- Cart drawer animations.
+- Wishlist animations.
+- Smooth scrolling.
+- Toast notifications.
+- Subtle scroll-triggered effects.
+
+Avoid excessive animations that negatively affect performance or accessibility.
+
+---
+
+# 3. HOMEPAGE
+
+Create an exceptional homepage containing:
+
+### A. Announcement bar
+- Free shipping announcements.
+- Limited-time discounts.
+- Special promotional messages.
+- Important delivery updates.
+
+### B. Navigation header
+Include:
+- Website logo.
+- Home.
+- Shop.
+- Categories.
+- New arrivals.
+- Best sellers.
+- Trending products.
+- Deals and offers.
+- Search bar.
+- Account icon.
+- Wishlist icon.
+- Shopping cart icon.
+- Mobile navigation menu.
+
+Make the navigation sticky when appropriate.
+
+### C. Hero section
+Create a premium full-width hero banner with:
+- High-resolution lifestyle imagery.
+- Attractive headline.
+- Short description.
+- Shop Now button.
+- Explore Collections button.
+- Promotional badge.
+- Optional animated background.
+
+### D. Featured categories
+Display beautiful category cards with images, names, and navigation links.
+
+### E. Trending products
+Display products with:
+- Product image.
+- Product name.
+- Current price.
+- Original price.
+- Discount percentage.
+- Rating.
+- Review count.
+- Wishlist button.
+- Quick-view option.
+- Add-to-cart button.
+
+### F. Best sellers
+Show popular products based on actual sales data.
+
+### G. New arrivals
+Display recently added products.
+
+### H. Special offers
+Include:
+- Discount banners.
+- Flash deals.
+- Limited-time promotions.
+- Coupon announcements.
+- Promotional countdowns where applicable.
+
+### I. Brand showcase
+Display featured brands and collections.
+
+### J. Customer testimonials
+Show genuine verified customer feedback.
+
+### K. Newsletter subscription
+Allow customers to subscribe to promotional emails with proper consent.
+
+### L. Footer
+Include:
+- About us.
+- Contact us.
+- FAQ.
+- Privacy policy.
+- Terms and conditions.
+- Refund policy.
+- Shipping policy.
+- Track order.
+- Returns and exchanges.
+- Social media links.
+- Payment method icons.
+- Newsletter subscription.
+
+---
+
+# 4. PRODUCT CATEGORIES
+
+Build a powerful category and subcategory management system.
+
+Support categories such as:
+- Electronics.
+- Fashion.
+- Men's clothing.
+- Women's clothing.
+- Footwear.
+- Beauty and personal care.
+- Home and kitchen.
+- Furniture.
+- Sports and fitness.
+- Accessories.
+- Books.
+- Toys.
+- Grocery.
+- Other custom categories.
+
+Allow administrators to:
+- Create categories.
+- Edit categories.
+- Delete categories.
+- Add subcategories.
+- Upload category images.
+- Configure category descriptions.
+- Change category order.
+- Feature selected categories.
+
+Categories must be dynamically loaded from the database.
+
+---
+
+# 5. PRODUCT LISTING PAGE
+
+Create a powerful product discovery experience.
+
+### Product filters
+- Price range.
+- Category.
+- Brand.
+- Color.
+- Size.
+- Rating.
+- Availability.
+- Discount.
+- Product condition.
+- Delivery options.
+
+### Sorting options
+- Recommended.
+- Popularity.
+- Newest.
+- Price low to high.
+- Price high to low.
+- Highest rated.
+- Biggest discount.
+
+### Additional functionality
+- Grid and list view.
+- Pagination or infinite scrolling.
+- Product count.
+- Active filter chips.
+- Clear all filters.
+- Search within category.
+- Quick view.
+- Wishlist.
+- Add to cart.
+- Responsive product cards.
+
+Filters and sorting must work with actual product data.
+
+---
+
+# 6. ADVANCED PRODUCT DETAILS PAGE
+
+Every product must have a dedicated page.
+
+Include:
+
+- Multiple high-resolution product images.
+- Image gallery.
+- Zoom functionality.
+- Product video where available.
+- Product title.
+- Brand.
+- Product price.
+- Original price.
+- Discount percentage.
+- Availability.
+- SKU.
+- Product description.
+- Detailed specifications.
+- Product features.
+- Product dimensions.
+- Materials.
+- Color selection.
+- Size selection.
+- Quantity selector.
+- Variant selection.
+- Delivery estimate.
+- Shipping information.
+- Return policy.
+- Warranty information.
+- Stock availability.
+- Add to cart.
+- Buy now.
+- Add to wishlist.
+- Share product.
+
+### Customer reviews
+- Star ratings.
+- Written reviews.
+- Verified purchase labels.
+- Customer-uploaded photos.
+- Review sorting.
+- Helpful review voting.
+- Review reporting.
+- Admin moderation.
+
+### Related products
+Display:
+- Similar products.
+- Frequently bought together.
+- Recently viewed.
+- Recommended products.
+- Other products from the same brand.
+
+---
+
+# 7. ADVANCED SEARCH SYSTEM
+
+Implement a powerful search engine.
+
+Features:
+- Instant search suggestions.
+- Autocomplete.
+- Product image previews.
+- Search by product name.
+- Search by SKU.
+- Search by brand.
+- Search by category.
+- Typo-tolerant search.
+- Recent searches.
+- Popular searches.
+- Search history.
+- Relevant product recommendations.
+- No-results suggestions.
+
+Search should be fast and should return relevant products.
+
+---
+
+# 8. SHOPPING CART
+
+Create a fully functional shopping cart.
+
+Features:
+- Add products.
+- Remove products.
+- Update quantities.
+- Select product variants.
+- Change product quantities.
+- Display product images.
+- Display individual prices.
+- Display subtotal.
+- Display discounts.
+- Calculate shipping.
+- Calculate taxes where applicable.
+- Display final total.
+- Apply coupon codes.
+- Save cart between sessions.
+- Persistent cart for logged-in customers.
+- Guest shopping cart.
+- Cart item availability validation.
+
+Provide an animated side-cart drawer.
+
+Prevent customers from purchasing unavailable inventory.
+
+---
+
+# 9. CHECKOUT SYSTEM
+
+Build a professional, simple, secure checkout experience.
+
+### Step 1: Customer information
+- Full name.
+- Email address.
+- Mobile number.
+
+### Step 2: Delivery address
+- House number.
+- Street.
+- City.
+- State.
+- Postal code.
+- Country.
+- Address type.
+
+### Step 3: Shipping method
+- Standard delivery.
+- Express delivery.
+- Available delivery options.
+- Shipping costs.
+- Estimated delivery dates.
+
+### Step 4: Payment method
+Support integration with payment providers such as:
+- Stripe.
+- Razorpay.
+- PayPal.
+- Other regionally supported payment gateways.
+
+Payment options may include:
+- Credit cards.
+- Debit cards.
+- UPI.
+- Net banking.
+- Wallets.
+- Cash on delivery, if enabled.
+- Other provider-supported methods.
+
+### Step 5: Order confirmation
+Display:
+- Order number.
+- Purchased products.
+- Delivery address.
+- Payment status.
+- Order summary.
+- Expected delivery date.
+
+IMPORTANT:
+Use secure, provider-hosted or tokenized payment flows. Never store raw card numbers, CVVs, or payment credentials.
+
+Verify payment status using trusted server-side provider verification and signed webhooks.
+
+Never mark an order as paid just because the browser reports payment success.
+
+---
+
+# 10. CUSTOMER AUTHENTICATION
+
+Build a complete customer account system.
+
+Include:
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Forgot password.
+- Password reset.
+- Secure session management.
+- Optional Google login.
+- Optional other OAuth providers.
+- Account security settings.
+
+Use secure password hashing and proper authentication controls.
+
+---
+
+# 11. CUSTOMER DASHBOARD
+
+Every customer should have a personal dashboard.
+
+### Dashboard sections
+1. Account overview.
+2. Personal information.
+3. My orders.
+4. Order details.
+5. Track my order.
+6. My wishlist.
+7. Saved addresses.
+8. Payment history.
+9. My reviews.
+10. Recently viewed products.
+11. Notifications.
+12. Returns and refunds.
+13. Support tickets.
+14. Change password.
+15. Logout.
+
+Customers should be able to update their personal information and manage their accounts.
+
+---
+
+# 12. WISHLIST SYSTEM
+
+Build a fully functional wishlist.
+
+Features:
+- Add products to wishlist.
+- Remove products.
+- Move products to cart.
+- Save wishlist between sessions.
+- Display stock availability.
+- Notify customers of price drops where supported.
+- Notify customers when wishlist products are back in stock.
+
+---
+
+# 13. ORDER MANAGEMENT
+
+Implement a complete order management system.
+
+Order statuses:
+- Pending.
+- Payment processing.
+- Confirmed.
+- Processing.
+- Packed.
+- Shipped.
+- Out for delivery.
+- Delivered.
+- Cancelled.
+- Return requested.
+- Returned.
+- Refund processing.
+- Refunded.
+
+Each order should contain:
+- Unique order ID.
+- Customer details.
+- Product details.
+- Quantity.
+- Prices.
+- Discounts.
+- Shipping address.
+- Payment information reference.
+- Order status.
+- Tracking number.
+- Order timestamps.
+
+Provide an order history and detailed tracking timeline.
+
+---
+
+# 14. SHIPPING AND DELIVERY MANAGEMENT
+
+Include:
+- Shipping zones.
+- Shipping rates.
+- Free shipping rules.
+- Minimum order value.
+- Express shipping.
+- Delivery estimates.
+- Tracking integration.
+- Courier integration.
+- Shipment status updates.
+- Shipping label management.
+- Delivery notifications.
+- Return shipping management.
+
+Support integration with suitable courier services based on the operating country.
+
+---
+
+# 15. ADMINISTRATOR DASHBOARD
+
+Create a powerful and professional admin dashboard.
+
+Only authorized administrators can access it.
+
+### Dashboard overview
+Show:
+- Total revenue.
+- Total orders.
+- Total customers.
+- Total products.
+- Pending orders.
+- Completed orders.
+- Cancelled orders.
+- Low-stock products.
+- Recent transactions.
+- Sales charts.
+- Revenue charts.
+- Top-selling products.
+- Recent customer activity.
+
+### Product management
+Administrators can:
+- Add products.
+- Edit products.
+- Delete products.
+- Upload multiple images.
+- Add product videos.
+- Configure variants.
+- Update pricing.
+- Configure discounts.
+- Manage inventory.
+- Manage categories.
+- Manage brands.
+- Manage product visibility.
+
+### Order management
+Administrators can:
+- View all orders.
+- Search orders.
+- Filter orders.
+- Update statuses.
+- Manage cancellations.
+- Approve returns.
+- Process refunds through payment providers.
+- Manage shipments.
+- Download invoices.
+
+### Customer management
+Administrators can:
+- View customers.
+- Search customers.
+- View order histories.
+- Manage customer accounts.
+- Handle customer support.
+- Apply account restrictions where justified.
+
+### Coupon management
+Administrators can create:
+- Percentage discounts.
+- Fixed discounts.
+- Free shipping coupons.
+- First-order discounts.
+- Category-specific coupons.
+- Product-specific coupons.
+- Minimum purchase coupons.
+- Time-limited promotions.
+
+Configure coupon expiration, usage limits, eligibility, and stacking rules.
+
+### Content management
+Allow administrators to manage:
+- Homepage banners.
+- Promotional sections.
+- Featured products.
+- Category banners.
+- Blog posts.
+- FAQs.
+- Static pages.
+- Navigation links.
+
+### Admin roles
+Support:
+- Super administrator.
+- Product manager.
+- Order manager.
+- Customer support.
+- Inventory manager.
+- Marketing manager.
+
+Implement role-based permissions and audit logs.
+
+---
+
+# 16. INVENTORY MANAGEMENT
+
+Build a real-time inventory system.
+
+Features:
+- Stock quantity.
+- SKU management.
+- Variant-level inventory.
+- Stock reservation during checkout.
+- Stock adjustment.
+- Low-stock alerts.
+- Out-of-stock handling.
+- Restock management.
+- Inventory movement history.
+- Supplier information.
+- Purchase order management.
+
+Use database transactions or equivalent concurrency controls to prevent overselling.
+
+---
+
+# 17. DISCOUNT AND PROMOTION ENGINE
+
+Support:
+- Percentage discounts.
+- Fixed discounts.
+- Flash sales.
+- Seasonal sales.
+- Buy one get one.
+- Bundle offers.
+- Free shipping.
+- Referral discounts.
+- Loyalty discounts.
+- First-order discounts.
+- Promotional coupon codes.
+
+Clearly show the original price, discounted price, and final payable amount.
+
+All discounts must be validated on the server.
+
+---
+
+# 18. NOTIFICATIONS
+
+Create an intelligent notification system.
+
+### Email notifications
+- Account registration.
+- Email verification.
+- Password reset.
+- Order confirmation.
+- Payment confirmation.
+- Shipping updates.
+- Delivery confirmation.
+- Cancellation confirmation.
+- Refund updates.
+- Back-in-stock alerts.
+
+### SMS notifications
+Integrate an appropriate SMS provider.
+
+### Push notifications
+Support browser push notifications with user permission.
+
+Provide notification preferences and unsubscribe options where applicable.
+
+---
+
+# 19. CUSTOMER SUPPORT
+
+Create a comprehensive support system.
+
+Features:
+- Contact form.
+- Support tickets.
+- FAQ section.
+- Order-related complaints.
+- Return requests.
+- Refund requests.
+- Live chat integration.
+- Support ticket history.
+- Admin responses.
+- Ticket status tracking.
+
+Optional: Integrate an AI chatbot that can answer product questions, explain policies, and help customers find products.
+
+The chatbot must not invent order or payment information.
+
+---
+
+# 20. RETURNS AND REFUNDS
+
+Build a complete returns management system.
+
+Include:
+- Return request form.
+- Select purchased items.
+- Return reason.
+- Image attachments.
+- Return eligibility checks.
+- Return approval or rejection.
+- Return tracking.
+- Refund processing.
+- Refund status.
+- Exchange requests.
+- Return policy display.
+
+Refunds must be initiated and verified through the relevant payment provider.
+
+---
+
+# 21. REVIEWS AND RATINGS
+
+Create a genuine product review system.
+
+Features:
+- 1–5 star ratings.
+- Written feedback.
+- Verified purchase badges.
+- Photo uploads.
+- Review moderation.
+- Report review.
+- Helpful votes.
+- Average rating calculation.
+- Rating distribution.
+
+Prevent duplicate reviews where appropriate.
+
+---
+
+# 22. LOYALTY AND REFERRAL PROGRAM
+
+Build an optional customer loyalty program.
+
+Features:
+- Earn reward points.
+- Redeem reward points.
+- Referral codes.
+- Referral rewards.
+- Membership levels.
+- Exclusive discounts.
+- Reward history.
+- Loyalty dashboard.
+
+Prevent abuse, duplicate rewards, and fraudulent referrals.
+
+---
+
+# 23. MULTI-VENDOR MARKETPLACE SUPPORT
+
+Design the architecture to optionally support multiple sellers.
+
+Seller dashboard:
+- Seller registration.
+- Seller verification.
+- Product listings.
+- Inventory management.
+- Order management.
+- Sales analytics.
+- Commission information.
+- Payout history.
+- Store profile.
+- Seller ratings.
+
+Admin controls:
+- Approve sellers.
+- Suspend sellers.
+- Manage commissions.
+- Manage disputes.
+- Manage payouts.
+- Moderate seller products.
+
+If multi-vendor functionality is not enabled, retain a clean single-store experience.
+
+---
+
+# 24. BLOG AND CONTENT MARKETING
+
+Create an integrated content management system.
+
+Features:
+- Blog homepage.
+- Blog categories.
+- Individual articles.
+- Featured images.
+- Related articles.
+- Author information.
+- Social sharing.
+- SEO metadata.
+- Search functionality.
+
+Use blogs to improve organic traffic and educate customers.
+
+---
+
+# 25. SEO OPTIMIZATION
+
+Implement professional SEO practices.
+
+Include:
+- Search-engine-friendly URLs.
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- XML sitemap.
+- Robots.txt.
+- Structured data.
+- Product schema.
+- Review schema where eligible.
+- Breadcrumb schema.
+- Open Graph metadata.
+- Social sharing metadata.
+- Optimized image alt text.
+- Internal linking.
+- Pagination SEO.
+- Proper redirects.
+
+Prevent duplicate product and category URLs.
+
+---
+
+# 26. PERFORMANCE OPTIMIZATION
+
+The website must be extremely fast.
+
+Implement:
+- Image optimization.
+- Responsive images.
+- WebP or AVIF support.
+- Lazy loading.
+- Code splitting.
+- Caching.
+- Database indexing.
+- Server-side rendering where appropriate.
+- Efficient API requests.
+- CDN support.
+- Minified assets.
+- Optimized fonts.
+- Loading skeletons.
+
+Target strong Core Web Vitals and excellent performance on mobile networks.
+
+Do not sacrifice functionality for speed.
+
+---
+
+# 27. RESPONSIVE DESIGN
+
+The entire website must work perfectly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Smartphones.
+- Small-screen devices.
+
+Mobile requirements:
+- Mobile-first layouts.
+- Touch-friendly buttons.
+- Responsive product grids.
+- Mobile navigation drawer.
+- Optimized checkout.
+- Sticky add-to-cart where useful.
+- Easy filtering.
+- Fast loading.
+- No horizontal overflow.
+
+The mobile website must feel like a premium shopping application.
+
+---
+
+# 28. SECURITY AND DATA PROTECTION
+
+Security is mandatory.
+
+Implement:
+- HTTPS.
+- Secure authentication.
+- Password hashing.
+- Role-based authorization.
+- Input validation.
+- Output encoding.
+- SQL injection protection.
+- Cross-site scripting protection.
+- CSRF protection where applicable.
+- Rate limiting.
+- Secure cookies.
+- File upload validation.
+- API authorization.
+- Payment security.
+- Webhook signature verification.
+- Audit logs.
+- Database backups.
+- Secret management.
+- Privacy-conscious analytics.
+
+Never expose API secrets, database credentials, private keys, or payment secrets in frontend code.
+
+Never trust prices, discounts, stock quantities, permissions, or payment statuses supplied by the browser.
+
+Ensure customers can only access their own private account and order information.
+
+---
+
+# 29. LEGAL AND TRUST PAGES
+
+Create professional pages for:
+- About us.
+- Contact us.
+- Privacy policy.
+- Terms and conditions.
+- Cookie policy.
+- Shipping policy.
+- Return and refund policy.
+- Warranty policy.
+- Payment policy.
+- Seller policy, if applicable.
+
+Use editable policy templates and require business-specific legal review before launch.
+
+Implement appropriate consent and privacy controls for the operating jurisdiction.
+
+---
+
+# 30. ANALYTICS AND REPORTING
+
+Provide an analytics dashboard.
+
+Track relevant events:
+- Product views.
+- Search queries.
+- Add to cart.
+- Remove from cart.
+- Checkout started.
+- Purchase completed.
+- Coupon usage.
+- Customer registrations.
+- Abandoned carts.
+
+Reports:
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Annual sales.
+- Revenue trends.
+- Product performance.
+- Category performance.
+- Conversion rate.
+- Average order value.
+- Returning customers.
+- Refund rates.
+- Inventory reports.
+
+Respect privacy requirements and user consent.
+
+---
+
+# 31. RECOMMENDED TECHNICAL ARCHITECTURE
+
+Use a modern, maintainable technology stack.
+
+Frontend:
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Accessible component library.
+
+Backend:
+- Next.js server functions or a dedicated Node.js backend.
+- REST APIs or typed server actions.
+- Business logic separated from UI.
+
+Database:
+- PostgreSQL.
+- Prisma ORM or an equivalent reliable ORM.
+
+Authentication:
+- Auth.js or a secure authentication provider.
+
+Storage:
+- Cloudinary or S3-compatible object storage.
+
+Payments:
+- Stripe or Razorpay, depending on the business location.
+
+Email:
+- Resend, SendGrid, or another transactional email provider.
+
+Deployment:
+- Vercel or an appropriate production hosting platform.
+- Managed PostgreSQL.
+- CDN.
+- Monitoring and error tracking.
+
+Use stable, compatible versions of dependencies.
+
+Do not hardcode credentials. Use environment variables and provide an example environment configuration without real secrets.
+
+---
+
+# 32. DATABASE DESIGN
+
+Create a properly normalized database schema.
+
+Include tables or equivalent entities for:
+
+- Users.
+- Roles.
+- Permissions.
+- Customer profiles.
+- Addresses.
+- Products.
+- Product images.
+- Product variants.
+- Categories.
+- Brands.
+- Inventory.
+- Inventory movements.
+- Carts.
+- Cart items.
+- Wishlists.
+- Wishlist items.
+- Orders.
+- Order items.
+- Payments.
+- Refunds.
+- Shipments.
+- Coupons.
+- Coupon usage.
+- Reviews.
+- Notifications.
+- Support tickets.
+- Return requests.
+- Loyalty points.
+- Referrals.
+- Sellers.
+- Seller products.
+- Payouts.
+- Blog posts.
+- Audit logs.
+
+Define relationships, constraints, indexes, timestamps, and appropriate deletion policies.
+
+Preserve historical order and payment records even when products or accounts change.
+
+---
+
+# 33. USER EXPERIENCE REQUIREMENTS
+
+Make the website extremely easy to use.
+
+A new customer should be able to:
+1. Open the homepage.
+2. Find a product.
+3. Explore product details.
+4. Select a variant.
+5. Add the product to cart.
+6. Apply a coupon.
+7. Enter a delivery address.
+8. Choose payment.
+9. Complete checkout.
+10. Receive confirmation.
+11. Track the order.
+
+Keep unnecessary steps to a minimum.
+
+Provide clear error messages and helpful guidance.
+
+Include empty states, loading states, success states, and error states for all major workflows.
+
+---
+
+# 34. ACCESSIBILITY
+
+Follow WCAG accessibility principles.
+
+Implement:
+- Keyboard navigation.
+- Screen-reader-friendly labels.
+- Visible focus indicators.
+- Proper heading hierarchy.
+- Sufficient color contrast.
+- Accessible form errors.
+- Descriptive image alt text.
+- Reduced-motion support.
+- Accessible modals and menus.
+
+---
+
+# 35. TESTING AND QUALITY ASSURANCE
+
+Test the entire application before declaring it complete.
+
+### Functional testing
+- Registration.
+- Login.
+- Password reset.
+- Product browsing.
+- Search.
+- Filters.
+- Cart.
+- Coupons.
+- Checkout.
+- Payment verification.
+- Orders.
+- Order tracking.
+- Returns.
+- Refunds.
+- Reviews.
+- Wishlist.
+- Admin dashboard.
+- Inventory updates.
+
+### Security testing
+- Unauthorized admin access.
+- Customer data isolation.
+- Payment webhook verification.
+- API authorization.
+- Input validation.
+- Rate limiting.
+- File upload security.
+
+### Compatibility testing
+- Chrome.
+- Firefox.
+- Safari.
+- Edge.
+- Android browsers.
+- iOS browsers.
+
+Fix all critical bugs before launch.
+
+---
+
+# 36. FINAL DELIVERY REQUIREMENTS
+
+Deliver a complete working project.
+
+The final delivery must include:
+
+1. Fully functional frontend.
+2. Fully functional backend.
+3. Database schema and migrations.
+4. Authentication system.
+5. Payment integration.
+6. Product management.
+7. Cart and checkout.
+8. Customer dashboard.
+9. Admin dashboard.
+10. Inventory management.
+11. Order management.
+12. Responsive design.
+13. SEO implementation.
+14. Security implementation.
+15. Sample product data.
+16. Setup instructions.
+17. Environment variable example.
+18. Deployment instructions.
+19. Testing instructions.
+20. API documentation.
+
+Include a properly configured demo mode if live payment credentials are unavailable.
+
+Clearly distinguish simulated payment behavior from real payment processing.
+
+---
+
+# 37. MOST IMPORTANT EXECUTION INSTRUCTIONS
+
+Follow these rules throughout development:
+
+- Do not build a static mockup.
+- Do not leave nonfunctional buttons.
+- Do not use fake payment success.
+- Do not hardcode product listings as the only data source.
+- Do not create placeholder admin functionality.
+- Do not ignore mobile devices.
+- Do not expose sensitive information.
+- Do not skip database implementation.
+- Do not skip testing.
+- Do not sacrifice functionality for visual design.
+- Do not sacrifice visual quality for functionality.
+
+Build every feature as a properly connected part of the application.
+
+Use reusable components and clean architecture.
+
+If a third-party integration requires credentials, implement the integration correctly, provide setup instructions, and clearly identify the missing configuration rather than pretending it works.
+
+Work in logical development phases, but continue until the complete application is implemented.
+
+At the end, provide a summary of implemented functionality, remaining external configuration requirements, test results, and deployment instructions.
+
+# FINAL GOAL
+
+Create an extraordinary e-commerce platform that combines:
+
+- The premium shopping experience of leading international brands.
+- The convenience of modern online marketplaces.
+- The speed of a high-performance web application.
+- The reliability of professional commerce infrastructure.
+- The simplicity of an exceptionally designed shopping interface.
+
+The result should look premium, work flawlessly, be easy to navigate, and be technically robust enough to grow into a serious online business.
+
+BUILD THE COMPLETE PRODUCT, NOT JUST THE DESIGN.
